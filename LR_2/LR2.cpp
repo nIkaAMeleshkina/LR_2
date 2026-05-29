@@ -286,7 +286,7 @@ vector<pair<int, int>> solveUNIFORM(vector<pair<int, int>>& wallet, int amount) 
 void writeOutput(const string& filename, const vector<vector<pair<int, int>>>& allResults) {
     ofstream file(filename);
     if (!file.is_open()) {
-        cerr << "Error: cannot create file " << filename << endl;
+        cerr << "Ошибка, нельзя открыть файл " << filename << endl;
         return;
     }
 
@@ -312,7 +312,7 @@ int main() {
 
     vector<TestCase> tests = parseInput("input.json");
     if (tests.empty()) {
-        cerr << "Error: no valid test cases found or input.json is missing" << endl;
+        cerr << "Ошибка: не найдены допустимые тестовые примеры или отсутствует файл input.json" << endl;
         return 1;
     }
 
